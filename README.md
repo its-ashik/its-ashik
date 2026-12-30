@@ -49,50 +49,9 @@ Alongside my academic foundation in **Accounting (BBA Honours & Master's)**, I a
 ### `$ ls ~/featured-projects`
 
 <p align="center">
-  <a href="https://sunnah-circle.pages.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg">
-      <img src="./assets/project-1-dark.svg" width="49%" alt="Sunnah Circle">
-    </picture>
-  </a>
-  <a href="https://github.com/itsashikhossen/First-Takbir-Forty-Days">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg">
-      <img src="./assets/project-2-dark.svg" width="49%" alt="First Takbir 40 Days">
-    </picture>
-  </a>
-  <br>
-  <a href="https://github.com/itsashikhossen/EcoBite">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg">
-      <img src="./assets/project-3-dark.svg" width="49%" alt="EcoBite">
-    </picture>
-  </a>
-  <a href="https://github.com/itsashikhossen/new-kochi-drugs">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-4-light.svg">
-      <img src="./assets/project-4-dark.svg" width="49%" alt="New Kochi Drugs Centre">
-    </picture>
-  </a>
-  <br>
-  <a href="https://github.com/itsashikhossen/Taqwa">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-5-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-5-light.svg">
-      <img src="./assets/project-5-dark.svg" width="49%" alt="Taqwa Masala Automation">
-    </picture>
-  </a>
-  <a href="https://github.com/itsashikhossen/love-for-cafe">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-6-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-6-light.svg">
-      <img src="./assets/project-6-dark.svg" width="49%" alt="Love For Cafe">
-    </picture>
-  </a>
+  <a href="https://sunnah-circle.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg"><img src="./assets/project-1-dark.svg" width="49%" alt="Sunnah Circle"></picture></a> <a href="https://github.com/itsashikhossen/First-Takbir-Forty-Days"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg"><img src="./assets/project-2-dark.svg" width="49%" alt="First Takbir 40 Days"></picture></a><br>
+  <a href="https://github.com/itsashikhossen/EcoBite"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg"><img src="./assets/project-3-dark.svg" width="49%" alt="EcoBite"></picture></a> <a href="https://github.com/itsashikhossen/new-kochi-drugs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-4-light.svg"><img src="./assets/project-4-dark.svg" width="49%" alt="New Kochi Drugs Centre"></picture></a><br>
+  <a href="https://github.com/itsashikhossen/Taqwa"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-5-light.svg"><img src="./assets/project-5-dark.svg" width="49%" alt="Taqwa Masala Automation"></picture></a> <a href="https://github.com/itsashikhossen/love-for-cafe"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-6-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-6-light.svg"><img src="./assets/project-6-dark.svg" width="49%" alt="Love For Cafe"></picture></a>
 </p>
 
 <details>
