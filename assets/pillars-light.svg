@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" fill="none">
+  <defs>
+    <linearGradient id="cardL" x1="0" y1="0" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes flow { to { stroke-dashoffset: -24; } }
+      @keyframes pulseNode { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+      .net { stroke-dasharray: 4 4; animation: flow 1.8s linear infinite; }
+      .pn { animation: pulseNode 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="320" height="218" rx="16" fill="url(#cardL)" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="20" y="20" width="44" height="44" rx="11" fill="#F0F9FF" stroke="#0284C7" stroke-opacity="0.35"/>
+  <polygon points="42,30 54,36 42,42 30,36" fill="#0284C7"/>
+  <polyline points="30,42 42,48 54,42" stroke="#0284C7" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="30,48 42,54 54,48" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+  <text x="296" y="42" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#0284C7">01</text>
+
+  <text x="20" y="92" class="sans" font-size="17" font-weight="700" fill="#0F172A">Full-Stack &amp; Edge UI</text>
+  <text x="20" y="114" class="sans" font-size="12.5" fill="#475569">High-speed interfaces, PWAs &amp; global</text>
+  <text x="20" y="131" class="sans" font-size="12.5" fill="#475569">multi-portal cloud deployments.</text>
+
+  <g transform="translate(20, 154)">
+    <rect x="0" y="0" width="66" height="22" rx="6" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="33" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="#0369A1">Next.js</text>
+    <rect x="74" y="0" width="56" height="22" rx="6" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="102" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="#0369A1">React</text>
+    <rect x="138" y="0" width="84" height="22" rx="6" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="180" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="#0369A1">TypeScript</text>
+    <rect x="0" y="28" width="86" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="43" y="42.5" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">HTML / CSS</text>
+    <rect x="94" y="28" width="90" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="139" y="42.5" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">Tailwind v4</text>
+  </g>
+
+  <rect x="340" y="1" width="320" height="218" rx="16" fill="url(#cardL)" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="359" y="20" width="44" height="44" rx="11" fill="#EEF2FF" stroke="#4F46E5" stroke-opacity="0.35"/>
+  <circle cx="372" cy="42" r="3.5" fill="#4F46E5" class="pn"/>
+  <circle cx="390" cy="34" r="3.5" fill="#0284C7" class="pn"/>
+  <circle cx="390" cy="50" r="3.5" fill="#059669" class="pn"/>
+  <path d="M375 40 L387 35 M375 44 L387 49" stroke="#4F46E5" stroke-width="1.6" class="net"/>
+  <text x="635" y="42" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#4F46E5">02</text>
+
+  <text x="359" y="92" class="sans" font-size="17" font-weight="700" fill="#0F172A">AI &amp; Backend Systems</text>
+  <text x="359" y="114" class="sans" font-size="12.5" fill="#475569">AI-driven engineering, async queues,</text>
+  <text x="359" y="131" class="sans" font-size="12.5" fill="#475569">REST APIs &amp; real-time databases.</text>
+
+  <g transform="translate(359, 154)">
+    <rect x="0" y="0" width="62" height="22" rx="6" fill="#EEF2FF" stroke="#C7D2FE"/>
+    <text x="31" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="#4338CA">Python</text>
+    <rect x="70" y="0" width="68" height="22" rx="6" fill="#EEF2FF" stroke="#C7D2FE"/>
+    <text x="104" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="#4338CA">Node.js</text>
+    <rect x="146" y="0" width="76" height="22" rx="6" fill="#EEF2FF" stroke="#C7D2FE"/>
+    <text x="184" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="#4338CA">Firebase</text>
+    <rect x="0" y="28" width="90" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="45" y="42.5" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">Cloudflare</text>
+    <rect x="98" y="28" width="102" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="149" y="42.5" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">FastAPI · D1</text>
+  </g>
+
+  <rect x="679" y="1" width="320" height="218" rx="16" fill="url(#cardL)" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="698" y="20" width="44" height="44" rx="11" fill="#ECFDF5" stroke="#059669" stroke-opacity="0.35"/>
+  <rect x="710" y="42" width="5" height="12" rx="1.5" fill="#059669"/>
+  <rect x="718" y="36" width="5" height="18" rx="1.5" fill="#0284C7"/>
+  <rect x="726" y="30" width="5" height="24" rx="1.5" fill="#4F46E5"/>
+  <text x="974" y="42" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#059669">03</text>
+
+  <text x="698" y="92" class="sans" font-size="17" font-weight="700" fill="#0F172A">Finance &amp; Domain Edge</text>
+  <text x="698" y="114" class="sans" font-size="12.5" fill="#475569">BBA (Hons) &amp; Master's in Accounting</text>
+  <text x="698" y="131" class="sans" font-size="12.5" fill="#475569">powering accurate commerce logic.</text>
+
+  <g transform="translate(698, 154)">
+    <rect x="0" y="0" width="92" height="22" rx="6" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="46" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="#047857">Accounting</text>
+    <rect x="100" y="0" width="92" height="22" rx="6" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="146" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="#047857">E-Commerce</text>
+    <rect x="0" y="28" width="96" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="48" y="42.5" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">AI Workflows</text>
+    <rect x="104" y="28" width="110" height="22" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="159" y="42.5" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">SaaS Architecture</text>
+  </g>
+</svg>

@@ -1,88 +1,75 @@
-<!-- Animated 3D Dual-Theme Hero Banner -->
+<!-- Bespoke Dual-Theme Animated 3D Hero Architecture -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img src="./assets/hero-dark.svg" width="100%" alt="Ashik Hossen — Full-Stack Web & App Developer · AI-Driven Builder">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2">
+    <img src="./assets/hero-dark.svg?v=2" width="100%" alt="Ashik Hossen — Software & AI Architect">
   </picture>
 </p>
 
-<!-- Social & Contact Links -->
+<!-- Custom Obsidian / Porcelain Action Dock -->
 <p align="center">
-  <a href="https://github.com/its-ashik"><img src="https://img.shields.io/badge/GitHub-its--ashik-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/md-ashik-ai/"><img src="https://img.shields.io/badge/LinkedIn-md--ashik--ai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.facebook.com/mdashik4129"><img src="https://img.shields.io/badge/Facebook-mdashik4129-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-  <a href="https://sunnah-circle.pages.dev"><img src="https://img.shields.io/badge/Featured_Live-Sunnah_Circle-10B981?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Sunnah Circle Live"/></a>
-  <a href="mailto:ashikhossen7030@gmail.com"><img src="https://img.shields.io/badge/Email-ashikhossen7030-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/its-ashik"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-github-light.svg"><img src="./assets/btn-github-dark.svg" height="42" alt="GitHub"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/md-ashik-ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg"><img src="./assets/btn-linkedin-dark.svg" height="42" alt="LinkedIn"></picture></a>&nbsp;
+  <a href="https://www.facebook.com/mdashik4129"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-facebook-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-facebook-light.svg"><img src="./assets/btn-facebook-dark.svg" height="42" alt="Facebook"></picture></a>&nbsp;
+  <a href="https://sunnah-circle.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-live-light.svg"><img src="./assets/btn-live-dark.svg" height="42" alt="Sunnah Circle Live"></picture></a>&nbsp;
+  <a href="mailto:ashikhossen7030@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg"><img src="./assets/btn-email-dark.svg" height="42" alt="Email"></picture></a>
+</p>
+
+<br>
+
+<!-- 3-Column Animated Engineering & Domain Matrix -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg">
+    <img src="./assets/pillars-dark.svg" width="100%" alt="Engineering Pillars — Full-Stack, AI Systems & Accounting Domain Edge">
+  </picture>
 </p>
 
 ---
 
-### `$ cat about_me.md`
-
-Hey there, **It's Ashik Hossen** 👋 — a **Full-Stack Web & App Developer** and **AI-Driven Builder** from **Dhaka, Bangladesh**.
-
-Alongside my academic foundation in **Accounting (BBA Honours & Master's)**, I architect and ship modern web applications, multi-vendor cloud platforms, e-commerce systems, and AI-powered automation workflows—combining financial & business logic with clean software engineering.
-
-- 🎓 **Education:** BBA (Honours) & Master's in Accounting
-- 💻 **Focus:** Full-Stack Web & App Development, Cloud Edge Systems, AI-Assisted Engineering
-- 🚀 **Building:** Scalable SaaS, E-Commerce Marketplaces, PWAs & Python Automation Pipelines
-- 🌐 **3D Portfolio Website:** *Coming Soon*
-
----
-
-### `$ ls ~/tech-stack`
+### Selected Engineering Work
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,firebase,cloudflare,tailwind,vite,fastapi,sqlite,git,github&perline=8" alt="Tech Stack" />
-  </a>
-</p>
-
-| Domain | Technologies & Tools |
-| :--- | :--- |
-| **Frontend & UI** | `HTML5`, `CSS3`, `JavaScript`, `TypeScript`, `React`, `Next.js`, `Tailwind CSS`, `Vite`, `PWA` |
-| **Backend & Cloud** | `Node.js`, `Python`, `FastAPI`, `Cloudflare Workers & Pages`, `Cloudflare D1`, `Firebase Firestore`, `SQLite`, `Redis` |
-| **AI & Engineering** | `AI-Driven Full-Stack Development`, `Workflow & Webhook Automation`, `REST APIs`, `Git & GitHub Actions` |
-
----
-
-### `$ ls ~/featured-projects`
-
-<p align="center">
-  <a href="https://sunnah-circle.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg"><img src="./assets/project-1-dark.svg" width="49%" alt="Sunnah Circle"></picture></a> <a href="https://github.com/its-ashik/First-Takbir-Forty-Days"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg"><img src="./assets/project-2-dark.svg" width="49%" alt="First Takbir 40 Days"></picture></a><br>
-  <a href="https://github.com/its-ashik/EcoBite"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg"><img src="./assets/project-3-dark.svg" width="49%" alt="EcoBite"></picture></a> <a href="https://github.com/its-ashik/new-kochi-drugs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-4-light.svg"><img src="./assets/project-4-dark.svg" width="49%" alt="New Kochi Drugs Centre"></picture></a><br>
-  <a href="https://github.com/its-ashik/Taqwa"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-5-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-5-light.svg"><img src="./assets/project-5-dark.svg" width="49%" alt="Taqwa Masala Automation"></picture></a> <a href="https://github.com/its-ashik/love-for-cafe"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-6-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-6-light.svg"><img src="./assets/project-6-dark.svg" width="49%" alt="Love For Cafe"></picture></a>
+  <a href="https://sunnah-circle.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg?v=2"><img src="./assets/project-1-dark.svg?v=2" width="49%" alt="Sunnah Circle"></picture></a> <a href="https://github.com/its-ashik/First-Takbir-Forty-Days"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg?v=2"><img src="./assets/project-2-dark.svg?v=2" width="49%" alt="First Takbir 40 Days"></picture></a><br>
+  <a href="https://github.com/its-ashik/EcoBite"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg?v=2"><img src="./assets/project-3-dark.svg?v=2" width="49%" alt="EcoBite"></picture></a> <a href="https://github.com/its-ashik/new-kochi-drugs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="./assets/project-4-light.svg?v=2"><img src="./assets/project-4-dark.svg?v=2" width="49%" alt="New Kochi Drugs Centre"></picture></a><br>
+  <a href="https://github.com/its-ashik/Taqwa"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-5-dark.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="./assets/project-5-light.svg?v=2"><img src="./assets/project-5-dark.svg?v=2" width="49%" alt="Taqwa Masala Automation"></picture></a> <a href="https://github.com/its-ashik/love-for-cafe"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-6-dark.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="./assets/project-6-light.svg?v=2"><img src="./assets/project-6-dark.svg?v=2" width="49%" alt="Love For Cafe"></picture></a>
 </p>
 
 <details>
-<summary><b>📋 View All Repositories & Live Deployments</b></summary>
+<summary><b>Architecture &amp; Deployment Index</b></summary>
 
-| Project | Highlights | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **Sunnah Circle** | Multi-vendor marketplace (Customer, Vendor & Admin portals) | Cloudflare Workers, Pages, D1 | [Repo](https://github.com/its-ashik/sunnah-circle) · [Live](https://sunnah-circle.pages.dev) |
-| **First Takbir 40 Days** | Bilingual PWA tracker, Tasbih, Audio, Quiz & Scholar Admin Panel | Python REST API, SQLite, PWA | [Repo](https://github.com/its-ashik/First-Takbir-Forty-Days) |
-| **EcoBite** | Smart surplus food marketplace & dynamic pricing UI | React, TypeScript, Vite, Tailwind v4 | [Repo](https://github.com/its-ashik/EcoBite) |
-| **New Kochi Drugs Centre** | Online pharmacy platform (DGDA / DIMS inspired catalog) | JavaScript, Firebase Firestore | [Repo](https://github.com/its-ashik/new-kochi-drugs) |
-| **Taqwa Masala Automation** | Python AI commerce, webhook & async worker automation | Python 3.12, FastAPI, ARQ, Redis | [Repo](https://github.com/its-ashik/Taqwa) |
-| **Love For Cafe** | Artisan coffee & fresh pastries storefront | HTML5, CSS3 | [Repo](https://github.com/its-ashik/love-for-cafe) |
+<br>
+
+| # | Project | Architecture Highlights | Stack | Links |
+| :- | :--- | :--- | :--- | :--- |
+| `01` | **Sunnah Circle** | Multi-vendor platform with isolated Customer, Vendor & Super Admin deployments | Cloudflare Workers, Pages, D1 | [Source](https://github.com/its-ashik/sunnah-circle) · [Live](https://sunnah-circle.pages.dev) |
+| `02` | **First Takbir 40 Days** | Bilingual PWA tracker with audio, quizzes, PDFs & Scholar Admin portal | Python REST API, SQLite, PWA | [Source](https://github.com/its-ashik/First-Takbir-Forty-Days) |
+| `03` | **EcoBite** | Smart surplus food marketplace & dynamic pricing catalog (54 items, Vitest) | React, TypeScript, Vite, Tailwind v4 | [Source](https://github.com/its-ashik/EcoBite) |
+| `04` | **New Kochi Drugs Centre** | Online pharmacy storefront modeled after DGDA / DIMS medical directories | JavaScript, Firebase Firestore | [Source](https://github.com/its-ashik/new-kochi-drugs) |
+| `05` | **Taqwa Masala Automation** | Python AI commerce automation with FastAPI webhooks & async Redis workers | Python 3.12, FastAPI, ARQ, Redis | [Source](https://github.com/its-ashik/Taqwa) |
+| `06` | **Love For Cafe** | Responsive artisan coffee & bakery storefront UI | HTML5, CSS3 | [Source](https://github.com/its-ashik/love-for-cafe) |
 
 </details>
 
 ---
 
-### `$ ./contribution-snake`
+### Contribution Activity
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/its-ashik/its-ashik/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/its-ashik/its-ashik/output/github-snake.svg">
-    <img src="https://raw.githubusercontent.com/its-ashik/its-ashik/output/github-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
+    <img src="https://raw.githubusercontent.com/its-ashik/its-ashik/output/github-snake-dark.svg" alt="Contribution Snake" width="100%">
   </picture>
 </p>
 
-### `$ ./metrics --3d-isometric`
-
+<!-- 3D Horizon Footer -->
 <p align="center">
-  <img src="./assets/github-metrics.svg" alt="3D Isometric GitHub Metrics" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img src="./assets/footer-dark.svg" width="100%" alt="Ashik Hossen — Open to Global Engineering Collaborations">
+  </picture>
 </p>

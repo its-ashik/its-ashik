@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 44" width="184" height="44" fill="none">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="182" height="42" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <circle cx="22" cy="22" r="8" stroke="#059669" stroke-width="1.8"/><ellipse cx="22" cy="22" rx="3.6" ry="8" stroke="#059669" stroke-width="1.5"/><line x1="14" y1="22" x2="30" y2="22" stroke="#059669" stroke-width="1.5"/>
+  <text x="39" y="18" class="mono" font-size="9.5" font-weight="600" fill="#64748B">LIVE DEMO</text>
+  <text x="39" y="32" class="sans" font-size="12.5" font-weight="700" fill="#0F172A">Sunnah Circle</text>
+</svg>

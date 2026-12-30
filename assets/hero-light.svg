@@ -1,139 +1,134 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" fill="none">
   <defs>
-    <linearGradient id="bgGradL" x1="0" y1="0" x2="960" y2="320" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgL" x1="0" y1="0" x2="1000" y2="360" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="55%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#EFF6FF"/>
       <stop offset="100%" stop-color="#F0FDF4"/>
     </linearGradient>
-    <radialGradient id="glowCyanL" cx="0.78" cy="0.45" r="0.42">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.16"/>
-      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.06"/>
+    <radialGradient id="spot1L" cx="0.76" cy="0.48" r="0.42">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="cubeTopL" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#0284C7"/>
-    </linearGradient>
-    <linearGradient id="cubeLeftL" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0369A1"/>
-      <stop offset="100%" stop-color="#1E3A8A"/>
-    </linearGradient>
-    <linearGradient id="cubeRightL" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#4F46E5"/>
-      <stop offset="100%" stop-color="#312E81"/>
-    </linearGradient>
-    <linearGradient id="accentTextL" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="lineAccentL" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#0284C7"/>
       <stop offset="50%" stop-color="#4F46E5"/>
       <stop offset="100%" stop-color="#059669"/>
     </linearGradient>
-    <pattern id="gridL" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0284C7" stroke-opacity="0.07" stroke-width="1"/>
-    </pattern>
+    <linearGradient id="layerTopL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="layerMidL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="layerBotL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
     <style>
-      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      @keyframes floatY {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-10px); }
-      }
-      @keyframes floatSlow {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(7px); }
-      }
-      @keyframes pulseDot {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
-      }
-      @keyframes orbitSpin {
-        0% { transform: rotate(0deg); }
-        100% { transform: rotate(360deg); }
-      }
-      .cube-float { animation: floatY 4.6s ease-in-out infinite; }
-      .pill-float-1 { animation: floatSlow 5.2s ease-in-out infinite; }
-      .pill-float-2 { animation: floatY 5.8s ease-in-out infinite; }
-      .blink { animation: pulseDot 1.6s ease-in-out infinite; }
-      .orbit { transform-origin: 760px 160px; animation: orbitSpin 24s linear infinite; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes levitateTop { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+      @keyframes levitateMid { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes levitateBot { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes dashFlow { to { stroke-dashoffset: -48; } }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      .l-top { animation: levitateTop 4.8s ease-in-out infinite; }
+      .l-mid { animation: levitateMid 4.8s ease-in-out infinite 0.35s; }
+      .l-bot { animation: levitateBot 4.8s ease-in-out infinite 0.7s; }
+      .pulse { animation: pulse 1.8s ease-in-out infinite; }
+      .beam { stroke-dasharray: 6 6; animation: dashFlow 2.2s linear infinite; }
+      .ring { transform-origin: 765px 182px; animation: spinSlow 28s linear infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="958" height="318" rx="18" fill="url(#bgGradL)" stroke="#CBD5E1" stroke-width="1.5"/>
-  <rect x="1" y="1" width="958" height="318" rx="18" fill="url(#gridL)"/>
-  <rect x="1" y="1" width="958" height="318" rx="18" fill="url(#glowCyanL)"/>
+  <rect x="1" y="1" width="998" height="358" rx="20" fill="url(#bgL)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="1" y="1" width="998" height="358" rx="20" fill="url(#spot1L)"/>
 
-  <!-- Top macOS-style Glass Window -->
-  <rect x="28" y="22" width="540" height="276" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#CBD5E1" stroke-width="1"/>
-  <circle cx="50" cy="42" r="5" fill="#EF4444"/>
-  <circle cx="68" cy="42" r="5" fill="#F59E0B"/>
-  <circle cx="86" cy="42" r="5" fill="#10B981"/>
-  <text x="108" y="46" class="font-mono" font-size="11.5" fill="#64748B">~/its-ashik/profile.tsx</text>
-
-  <rect x="420" y="31" width="130" height="22" rx="11" fill="#ECFDF5" stroke="#10B981" stroke-opacity="0.5" stroke-width="1"/>
-  <circle cx="434" cy="42" r="3.5" fill="#059669" class="blink"/>
-  <text x="444" y="46" class="font-mono" font-size="10.5" fill="#047857">Open to Build</text>
-
-  <text x="48" y="88" class="font-mono" font-size="13" fill="#0284C7" letter-spacing="0.5">$ whoami  // It's Ashik</text>
-  <text x="48" y="132" class="font-sans" font-size="38" font-weight="800" fill="#0F172A" letter-spacing="-0.8">Ashik Hossen</text>
-  <rect x="48" y="144" width="210" height="3" rx="1.5" fill="url(#accentTextL)"/>
-
-  <text x="48" y="176" class="font-sans" font-size="16" font-weight="600" fill="#1E293B">Full-Stack Web &amp; App Developer · AI-Driven Builder</text>
-  <text x="48" y="201" class="font-sans" font-size="13" fill="#475569">BBA (Hons) &amp; Master's in Accounting · Dhaka, Bangladesh</text>
-
-  <g transform="translate(48, 224)">
-    <rect x="0" y="0" width="70" height="24" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-opacity="0.35"/>
-    <text x="35" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#0369A1">Next.js</text>
-
-    <rect x="78" y="0" width="60" height="24" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-opacity="0.35"/>
-    <text x="108" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#0369A1">React</text>
-
-    <rect x="146" y="0" width="88" height="24" rx="6" fill="#EEF2FF" stroke="#4F46E5" stroke-opacity="0.35"/>
-    <text x="190" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#4338CA">TypeScript</text>
-
-    <rect x="242" y="0" width="66" height="24" rx="6" fill="#ECFDF5" stroke="#059669" stroke-opacity="0.35"/>
-    <text x="275" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#047857">Python</text>
-
-    <rect x="316" y="0" width="76" height="24" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-opacity="0.35"/>
-    <text x="354" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#B45309">Firebase</text>
-
-    <rect x="400" y="0" width="94" height="24" rx="6" fill="#FFF7ED" stroke="#EA580C" stroke-opacity="0.35"/>
-    <text x="447" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#C2410C">Cloudflare</text>
+  <g stroke="#0284C7" stroke-opacity="0.09" stroke-width="1">
+    <line x1="500" y1="220" x2="120" y2="358"/>
+    <line x1="560" y1="220" x2="340" y2="358"/>
+    <line x1="620" y1="220" x2="560" y2="358"/>
+    <line x1="680" y1="220" x2="780" y2="358"/>
+    <line x1="740" y1="220" x2="980" y2="358"/>
+    <line x1="160" y1="278" x2="980" y2="278"/>
+    <line x1="90" y1="308" x2="990" y2="308"/>
+    <line x1="40" y1="336" x2="995" y2="336"/>
   </g>
 
-  <text x="48" y="278" class="font-mono" font-size="11.5" fill="#64748B">&gt; Blending Financial Precision with AI-Powered Software Engineering_</text>
-
-  <g class="orbit">
-    <circle cx="760" cy="160" r="108" fill="none" stroke="#0284C7" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="6 6"/>
-    <circle cx="760" cy="52" r="4.5" fill="#0284C7"/>
-    <circle cx="854" cy="214" r="4" fill="#059669"/>
-    <circle cx="666" cy="214" r="3.5" fill="#4F46E5"/>
+  <g transform="translate(52, 42)">
+    <rect x="0" y="0" width="194" height="26" rx="13" fill="#ECFDF5" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="16" cy="13" r="4" fill="#059669" class="pulse"/>
+    <text x="28" y="17" class="mono" font-size="11" font-weight="600" fill="#047857" letter-spacing="0.4">AVAILABLE FOR PROJECTS</text>
+    <text x="212" y="17" class="mono" font-size="11.5" fill="#64748B">DHAKA, BD · UTC+6</text>
   </g>
 
-  <ellipse cx="760" cy="248" rx="58" ry="12" fill="#94A3B8" opacity="0.35"/>
+  <text x="52" y="114" class="mono" font-size="13.5" font-weight="600" fill="#0284C7" letter-spacing="1.4">IT'S ASHIK — SOFTWARE &amp; AI ARCHITECT</text>
+  <text x="50" y="174" class="sans" font-size="56" font-weight="800" fill="#0F172A" letter-spacing="-1.6">Ashik Hossen</text>
+  <rect x="52" y="190" width="260" height="3.5" rx="1.75" fill="url(#lineAccentL)"/>
 
-  <g class="cube-float">
-    <polygon points="760,144 824,180 760,216 696,180" fill="#E2E8F0" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1"/>
-    <polygon points="696,180 760,216 760,236 696,200" fill="#CBD5E1" stroke="#94A3B8" stroke-width="1"/>
-    <polygon points="824,180 760,216 760,236 824,200" fill="#C7D2FE" stroke="#6366F1" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="52" y="228" class="sans" font-size="17" font-weight="600" fill="#1E293B">Designing &amp; shipping full-stack web platforms, edge apps &amp; AI systems.</text>
+  <text x="52" y="254" class="sans" font-size="13.5" fill="#475569">BBA (Hons) &amp; Master's in Accounting · Merging Financial Rigor with Code</text>
 
-    <polygon points="760,72 820,106 760,140 700,106" fill="url(#cubeTopL)" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1.2"/>
-    <polygon points="700,106 760,140 760,204 700,170" fill="url(#cubeLeftL)" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
-    <polygon points="820,106 760,140 760,204 820,170" fill="url(#cubeRightL)" stroke="#A5B4FC" stroke-opacity="0.5" stroke-width="1"/>
+  <g transform="translate(52, 284)">
+    <rect x="0" y="0" width="142" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="14" y="19" class="mono" font-size="10" fill="#64748B">ARCHITECTURE</text>
+    <text x="14" y="35" class="sans" font-size="13" font-weight="700" fill="#0369A1">Edge &amp; Full-Stack</text>
 
-    <text x="760" y="112" text-anchor="middle" class="font-mono" font-size="16" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>
-    <text x="0" y="0" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#E0F2FE" transform="translate(730, 160) skewY(28)">DEV</text>
-    <text x="0" y="0" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#E0E7FF" transform="translate(790, 160) skewY(-28)">AI</text>
+    <rect x="154" y="0" width="146" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="168" y="19" class="mono" font-size="10" fill="#64748B">AUTOMATION</text>
+    <text x="168" y="35" class="sans" font-size="13" font-weight="700" fill="#4338CA">Python &amp; AI Agents</text>
+
+    <rect x="312" y="0" width="150" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="326" y="19" class="mono" font-size="10" fill="#64748B">DOMAIN EDGE</text>
+    <text x="326" y="35" class="sans" font-size="13" font-weight="700" fill="#047857">Finance &amp; Commerce</text>
   </g>
 
-  <g class="pill-float-1">
-    <rect x="602" y="62" width="118" height="32" rx="9" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
-    <path d="M622 72 L616 79 H621 L619 85 L626 77 H621 Z" fill="#F59E0B"/>
-    <text x="668" y="82" text-anchor="middle" class="font-mono" font-size="11" font-weight="600" fill="#0369A1">AI + Code</text>
+  <g class="ring">
+    <circle cx="765" cy="182" r="134" fill="none" stroke="#0284C7" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="4 8"/>
+    <circle cx="765" cy="48" r="4" fill="#0284C7"/>
+    <circle cx="881" cy="249" r="3.5" fill="#059669"/>
+    <circle cx="649" cy="249" r="3.5" fill="#4F46E5"/>
   </g>
-  <g class="pill-float-2">
-    <rect x="802" y="234" width="132" height="32" rx="9" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
-    <rect x="815" y="249" width="3" height="7" rx="1" fill="#059669"/>
-    <rect x="820" y="245" width="3" height="11" rx="1" fill="#0284C7"/>
-    <rect x="825" y="242" width="3" height="14" rx="1" fill="#4F46E5"/>
-    <text x="878" y="254" text-anchor="middle" class="font-mono" font-size="11" font-weight="600" fill="#047857">Finance + Tech</text>
+
+  <ellipse cx="765" cy="306" rx="108" ry="22" fill="#94A3B8" opacity="0.32"/>
+
+  <line x1="765" y1="92" x2="765" y2="262" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.6" class="beam"/>
+  <line x1="695" y1="130" x2="695" y2="245" stroke="#4F46E5" stroke-opacity="0.35" stroke-width="1.2" class="beam"/>
+  <line x1="835" y1="130" x2="835" y2="245" stroke="#059669" stroke-opacity="0.35" stroke-width="1.2" class="beam"/>
+
+  <g class="l-bot">
+    <polygon points="765,204 865,244 765,284 665,244" fill="url(#layerBotL)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.2"/>
+    <polygon points="665,244 765,284 765,296 665,256" fill="#065F46"/>
+    <polygon points="865,244 765,284 765,296 865,256" fill="#064E3B"/>
+    <text x="765" y="248" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FFFFFF">D1 · FIREBASE · SQLITE</text>
+  </g>
+
+  <g class="l-mid">
+    <polygon points="765,140 865,180 765,220 665,180" fill="url(#layerMidL)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.2"/>
+    <polygon points="665,180 765,220 765,232 665,192" fill="#3730A3"/>
+    <polygon points="865,180 765,220 765,232 865,192" fill="#312E81"/>
+    <text x="765" y="184" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FFFFFF">PYTHON · NODE · AI AGENTS</text>
+  </g>
+
+  <g class="l-top">
+    <polygon points="765,76 865,116 765,156 665,116" fill="url(#layerTopL)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.3"/>
+    <polygon points="665,116 765,156 765,168 665,128" fill="#0369A1"/>
+    <polygon points="865,116 765,156 765,168 865,128" fill="#075985"/>
+    <text x="765" y="120" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#FFFFFF">NEXT.JS · REACT · TS</text>
+  </g>
+
+  <g class="l-top">
+    <rect x="862" y="54" width="96" height="28" rx="8" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+    <circle cx="876" cy="68" r="3" fill="#0284C7"/>
+    <text x="916" y="72" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#0369A1">3D STACK</text>
+  </g>
+  <g class="l-bot">
+    <rect x="590" y="294" width="118" height="28" rx="8" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+    <circle cx="604" cy="308" r="3" fill="#059669"/>
+    <text x="654" y="312" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#047857">CLOUDFLARE</text>
   </g>
 </svg>
