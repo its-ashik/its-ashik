@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 128" width="460" height="128" fill="none">
+  <defs>
+    <linearGradient id="cg_project-2" x1="0" y1="0" x2="460" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="458" height="126" rx="14" fill="url(#cg_project-2)" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="1" y="1" width="5" height="126" rx="2.5" fill="#0284C7"/>
+
+  <!-- 3D Icon Box -->
+  <rect x="18" y="18" width="36" height="36" rx="10" fill="#F1F5F9" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.2"/>
+  <circle cx="36" cy="36" r="11" stroke="#0284C7" stroke-width="2.2"/>
+                   <polygon points="36,29 39,36 36,43 33,36" fill="#0284C7"/>
+
+  <!-- Title & Tag -->
+  <text x="66" y="34" class="sans" font-size="16" font-weight="700" fill="#0F172A">First Takbir 40 Days</text>
+  <rect x="66" y="42" width="125" height="18" rx="5" fill="#F1F5F9" stroke="#0284C7" stroke-opacity="0.35"/>
+  <text x="74" y="54" class="mono" font-size="9.5" font-weight="600" fill="#0284C7">PWA · FULL-STACK</text>
+
+  <!-- Arrow Button -->
+  <rect x="410" y="18" width="32" height="32" rx="8" fill="#EFF6FF" stroke="#0284C7" stroke-opacity="0.4"/>
+  <path d="M421 34 H431 M427 30 L431 34 L427 38" stroke="#0284C7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Descriptions -->
+  <text x="20" y="84" class="sans" font-size="12.5" font-weight="500" fill="#334155">40-Day Takbir-e-Ula &amp; Muhasaba Tracker App</text>
+  <text x="20" y="106" class="mono" font-size="11" fill="#64748B">Python REST API · SQLite · Scholar Admin Panel</text>
+</svg>

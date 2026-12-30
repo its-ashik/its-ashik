@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" fill="none">
+  <defs>
+    <linearGradient id="bgGradL" x1="0" y1="0" x2="960" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#F0FDF4"/>
+    </linearGradient>
+    <radialGradient id="glowCyanL" cx="0.78" cy="0.45" r="0.42">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cubeTopL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="cubeLeftL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="cubeRightL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="accentTextL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <pattern id="gridL" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0284C7" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(7px); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes orbitSpin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .cube-float { animation: floatY 4.6s ease-in-out infinite; }
+      .pill-float-1 { animation: floatSlow 5.2s ease-in-out infinite; }
+      .pill-float-2 { animation: floatY 5.8s ease-in-out infinite; }
+      .blink { animation: pulseDot 1.6s ease-in-out infinite; }
+      .orbit { transform-origin: 760px 160px; animation: orbitSpin 24s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="318" rx="18" fill="url(#bgGradL)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="1" y="1" width="958" height="318" rx="18" fill="url(#gridL)"/>
+  <rect x="1" y="1" width="958" height="318" rx="18" fill="url(#glowCyanL)"/>
+
+  <!-- Top macOS-style Glass Window -->
+  <rect x="28" y="22" width="540" height="276" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="50" cy="42" r="5" fill="#EF4444"/>
+  <circle cx="68" cy="42" r="5" fill="#F59E0B"/>
+  <circle cx="86" cy="42" r="5" fill="#10B981"/>
+  <text x="108" y="46" class="font-mono" font-size="11.5" fill="#64748B">~/itsashikhossen/profile.tsx</text>
+
+  <rect x="420" y="31" width="130" height="22" rx="11" fill="#ECFDF5" stroke="#10B981" stroke-opacity="0.5" stroke-width="1"/>
+  <circle cx="434" cy="42" r="3.5" fill="#059669" class="blink"/>
+  <text x="444" y="46" class="font-mono" font-size="10.5" fill="#047857">Open to Build</text>
+
+  <text x="48" y="88" class="font-mono" font-size="13" fill="#0284C7" letter-spacing="0.5">$ whoami  // It's Ashik</text>
+  <text x="48" y="132" class="font-sans" font-size="38" font-weight="800" fill="#0F172A" letter-spacing="-0.8">Ashik Hossen</text>
+  <rect x="48" y="144" width="210" height="3" rx="1.5" fill="url(#accentTextL)"/>
+
+  <text x="48" y="176" class="font-sans" font-size="16" font-weight="600" fill="#1E293B">Full-Stack Web &amp; App Developer · AI-Driven Builder</text>
+  <text x="48" y="201" class="font-sans" font-size="13" fill="#475569">BBA (Hons) &amp; Master's in Accounting · Dhaka, Bangladesh</text>
+
+  <g transform="translate(48, 224)">
+    <rect x="0" y="0" width="70" height="24" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-opacity="0.35"/>
+    <text x="35" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#0369A1">Next.js</text>
+
+    <rect x="78" y="0" width="60" height="24" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-opacity="0.35"/>
+    <text x="108" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#0369A1">React</text>
+
+    <rect x="146" y="0" width="88" height="24" rx="6" fill="#EEF2FF" stroke="#4F46E5" stroke-opacity="0.35"/>
+    <text x="190" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#4338CA">TypeScript</text>
+
+    <rect x="242" y="0" width="66" height="24" rx="6" fill="#ECFDF5" stroke="#059669" stroke-opacity="0.35"/>
+    <text x="275" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#047857">Python</text>
+
+    <rect x="316" y="0" width="76" height="24" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-opacity="0.35"/>
+    <text x="354" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#B45309">Firebase</text>
+
+    <rect x="400" y="0" width="94" height="24" rx="6" fill="#FFF7ED" stroke="#EA580C" stroke-opacity="0.35"/>
+    <text x="447" y="16" text-anchor="middle" class="font-mono" font-size="11" fill="#C2410C">Cloudflare</text>
+  </g>
+
+  <text x="48" y="278" class="font-mono" font-size="11.5" fill="#64748B">&gt; Blending Financial Precision with AI-Powered Software Engineering_</text>
+
+  <g class="orbit">
+    <circle cx="760" cy="160" r="108" fill="none" stroke="#0284C7" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <circle cx="760" cy="52" r="4.5" fill="#0284C7"/>
+    <circle cx="854" cy="214" r="4" fill="#059669"/>
+    <circle cx="666" cy="214" r="3.5" fill="#4F46E5"/>
+  </g>
+
+  <ellipse cx="760" cy="248" rx="58" ry="12" fill="#94A3B8" opacity="0.35"/>
+
+  <g class="cube-float">
+    <polygon points="760,144 824,180 760,216 696,180" fill="#E2E8F0" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1"/>
+    <polygon points="696,180 760,216 760,236 696,200" fill="#CBD5E1" stroke="#94A3B8" stroke-width="1"/>
+    <polygon points="824,180 760,216 760,236 824,200" fill="#C7D2FE" stroke="#6366F1" stroke-opacity="0.5" stroke-width="1"/>
+
+    <polygon points="760,72 820,106 760,140 700,106" fill="url(#cubeTopL)" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1.2"/>
+    <polygon points="700,106 760,140 760,204 700,170" fill="url(#cubeLeftL)" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
+    <polygon points="820,106 760,140 760,204 820,170" fill="url(#cubeRightL)" stroke="#A5B4FC" stroke-opacity="0.5" stroke-width="1"/>
+
+    <text x="760" y="112" text-anchor="middle" class="font-mono" font-size="16" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>
+    <text x="0" y="0" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#E0F2FE" transform="translate(730, 160) skewY(28)">DEV</text>
+    <text x="0" y="0" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#E0E7FF" transform="translate(790, 160) skewY(-28)">AI</text>
+  </g>
+
+  <g class="pill-float-1">
+    <rect x="602" y="62" width="118" height="32" rx="9" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2"/>
+    <path d="M622 72 L616 79 H621 L619 85 L626 77 H621 Z" fill="#F59E0B"/>
+    <text x="668" y="82" text-anchor="middle" class="font-mono" font-size="11" font-weight="600" fill="#0369A1">AI + Code</text>
+  </g>
+  <g class="pill-float-2">
+    <rect x="802" y="234" width="132" height="32" rx="9" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.2"/>
+    <rect x="815" y="249" width="3" height="7" rx="1" fill="#059669"/>
+    <rect x="820" y="245" width="3" height="11" rx="1" fill="#0284C7"/>
+    <rect x="825" y="242" width="3" height="14" rx="1" fill="#4F46E5"/>
+    <text x="878" y="254" text-anchor="middle" class="font-mono" font-size="11" font-weight="600" fill="#047857">Finance + Tech</text>
+  </g>
+</svg>

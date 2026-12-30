@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 128" width="460" height="128" fill="none">
+  <defs>
+    <linearGradient id="cg_project-6" x1="0" y1="0" x2="460" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="458" height="126" rx="14" fill="url(#cg_project-6)" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="1" y="1" width="5" height="126" rx="2.5" fill="#DB2777"/>
+
+  <!-- 3D Icon Box -->
+  <rect x="18" y="18" width="36" height="36" rx="10" fill="#F1F5F9" stroke="#DB2777" stroke-opacity="0.45" stroke-width="1.2"/>
+  <path d="M36 24 L38.8 32.2 L47 35 L38.8 37.8 L36 46 L33.2 37.8 L25 35 L33.2 32.2 Z" fill="#DB2777" fill-opacity="0.25" stroke="#DB2777" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Title & Tag -->
+  <text x="66" y="34" class="sans" font-size="16" font-weight="700" fill="#0F172A">Love For Cafe</text>
+  <rect x="66" y="42" width="111" height="18" rx="5" fill="#F1F5F9" stroke="#DB2777" stroke-opacity="0.35"/>
+  <text x="74" y="54" class="mono" font-size="9.5" font-weight="600" fill="#DB2777">WEB · BRAND UI</text>
+
+  <!-- Arrow Button -->
+  <rect x="410" y="18" width="32" height="32" rx="8" fill="#EFF6FF" stroke="#DB2777" stroke-opacity="0.4"/>
+  <path d="M421 34 H431 M427 30 L431 34 L427 38" stroke="#DB2777" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Descriptions -->
+  <text x="20" y="84" class="sans" font-size="12.5" font-weight="500" fill="#334155">Artisan Coffee &amp; Fresh Pastries Brand Website</text>
+  <text x="20" y="106" class="mono" font-size="11" fill="#64748B">HTML5 · Modern CSS · Responsive Storefront</text>
+</svg>
