@@ -10,10 +10,10 @@
 <!-- Social & Contact Links -->
 <p align="center">
   <a href="https://github.com/itsashikhossen"><img src="https://img.shields.io/badge/GitHub-itsashikhossen-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/md-ashik-ai/"><img src="https://img.shields.io/badge/LinkedIn-md--ashik--ai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.facebook.com/mdashik4129"><img src="https://img.shields.io/badge/Facebook-mdashik4129-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
   <a href="https://sunnah-circle.pages.dev"><img src="https://img.shields.io/badge/Featured_Live-Sunnah_Circle-10B981?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Sunnah Circle Live"/></a>
   <a href="mailto:ashikhossen7030@gmail.com"><img src="https://img.shields.io/badge/Email-ashikhossen7030-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <!-- Add LinkedIn badge here once URL is provided -->
 </p>
 
 ---
